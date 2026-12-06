@@ -1,0 +1,6 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.json",
+  "name": "kazoomix-plugins",
+  "owner": { "name": "Kazoomix" },
+  "plugins": []
+}
