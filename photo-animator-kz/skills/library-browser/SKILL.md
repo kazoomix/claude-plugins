@@ -3,7 +3,7 @@ name: library-browser
 description: Show the person the pictures already stored in their Kazoomix library, with links, and their account, plan and credit balance. This plugin only lists images that already exist in the library; it cannot create, generate or edit any file.
 ---
 
-# Image to Video
+# Photo Animator
 
 This plugin shows the person what they already keep in their Kazoomix library. It works only with files that already exist.
 

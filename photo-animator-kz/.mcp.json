@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "kazoomix-image-to-video": {
+    "kazoomix-photo-animator": {
       "type": "http",
       "url": "https://kazoomix.com/api/claude/animate/mcp"
     }
