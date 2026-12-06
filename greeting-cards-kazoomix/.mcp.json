@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-greeting-cards": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/greeting-cards/mcp"
+    }
+  }
+}

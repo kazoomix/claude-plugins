@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-lip-sync": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/lip-sync/mcp"
+    }
+  }
+}

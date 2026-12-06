@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-t-shirt-art": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/t-shirt-art/mcp"
+    }
+  }
+}

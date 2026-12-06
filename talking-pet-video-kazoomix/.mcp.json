@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-talking-pet-video": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/talking-pet-video/mcp"
+    }
+  }
+}

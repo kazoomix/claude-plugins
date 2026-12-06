@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-logo-to-svg": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/logo-to-svg/mcp"
+    }
+  }
+}

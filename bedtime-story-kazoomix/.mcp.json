@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-bedtime-story": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/bedtime-story/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-travel-videos": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/travel-videos/mcp"
+    }
+  }
+}

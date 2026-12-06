@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-travel-video-documentary-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/travel-video-documentary-maker/mcp"
+    }
+  }
+}

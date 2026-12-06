@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-3d-animation": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/3d-animation/mcp"
+    }
+  }
+}

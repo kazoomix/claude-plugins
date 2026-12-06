@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-greeting-card-invitation-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/greeting-card-invitation-maker/mcp"
+    }
+  }
+}

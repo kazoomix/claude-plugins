@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-fashion-designer": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/fashion-designer/mcp"
+    }
+  }
+}

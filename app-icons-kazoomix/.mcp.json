@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-app-icons": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/app-icons/mcp"
+    }
+  }
+}

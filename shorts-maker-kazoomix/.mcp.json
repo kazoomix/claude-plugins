@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-shorts-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/shorts-maker/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-pixel-art": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/pixel-art/mcp"
+    }
+  }
+}

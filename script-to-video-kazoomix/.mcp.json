@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-script-to-video": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/script-to-video/mcp"
+    }
+  }
+}

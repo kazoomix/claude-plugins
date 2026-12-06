@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-comedy-skit-video-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/comedy-skit-video-maker/mcp"
+    }
+  }
+}

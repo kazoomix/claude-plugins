@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-family-crest": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/family-crest/mcp"
+    }
+  }
+}

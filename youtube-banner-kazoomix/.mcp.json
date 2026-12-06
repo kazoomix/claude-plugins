@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-youtube-banner": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/youtube-banner/mcp"
+    }
+  }
+}

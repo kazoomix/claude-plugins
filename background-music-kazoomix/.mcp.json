@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-background-music": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/background-music/mcp"
+    }
+  }
+}

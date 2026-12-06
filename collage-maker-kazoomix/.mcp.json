@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-collage-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/collage-maker/mcp"
+    }
+  }
+}

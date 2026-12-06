@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-cinematic-video-maker-with-camera-moves": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/cinematic-video-maker-with-camera-moves/mcp"
+    }
+  }
+}

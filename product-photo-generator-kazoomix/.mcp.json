@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-product-photo-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/product-photo-generator/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-ringtone": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/ringtone/mcp"
+    }
+  }
+}

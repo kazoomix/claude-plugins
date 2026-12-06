@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-talking-photo": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/talking-photo/mcp"
+    }
+  }
+}

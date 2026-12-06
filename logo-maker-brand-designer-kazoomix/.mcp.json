@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-logo-maker-brand-designer": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/logo-maker-brand-designer/mcp"
+    }
+  }
+}

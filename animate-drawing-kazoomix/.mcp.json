@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-animate-drawing": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/animate-drawing/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-invitation": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/invitation/mcp"
+    }
+  }
+}

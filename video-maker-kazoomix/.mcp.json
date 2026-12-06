@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-video-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/video-maker/mcp"
+    }
+  }
+}

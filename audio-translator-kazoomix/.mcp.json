@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-audio-translator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/audio-translator/mcp"
+    }
+  }
+}

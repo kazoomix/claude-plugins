@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-album-cover": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/album-cover/mcp"
+    }
+  }
+}

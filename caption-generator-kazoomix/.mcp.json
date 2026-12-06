@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-caption-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/caption-generator/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-wallpapers": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/wallpapers/mcp"
+    }
+  }
+}

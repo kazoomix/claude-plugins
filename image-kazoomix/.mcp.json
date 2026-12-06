@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-image": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/image/mcp"
+    }
+  }
+}

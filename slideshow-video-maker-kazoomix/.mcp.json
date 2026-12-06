@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-slideshow-video-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/slideshow-video-maker/mcp"
+    }
+  }
+}

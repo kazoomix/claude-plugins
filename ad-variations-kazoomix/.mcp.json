@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-ad-variations": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/ad-variations/mcp"
+    }
+  }
+}

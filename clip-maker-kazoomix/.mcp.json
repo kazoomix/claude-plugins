@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-clip-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/clip-maker/mcp"
+    }
+  }
+}

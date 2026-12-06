@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-character": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/character/mcp"
+    }
+  }
+}

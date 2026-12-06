@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-video-editor-kz": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/video-editor-kz/mcp"
+    }
+  }
+}

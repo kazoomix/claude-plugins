@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-video-image-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/video-image-generator/mcp"
+    }
+  }
+}

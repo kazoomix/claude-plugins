@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-banner-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/banner-maker/mcp"
+    }
+  }
+}

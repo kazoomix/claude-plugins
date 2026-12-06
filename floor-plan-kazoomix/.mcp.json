@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-floor-plan": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/floor-plan/mcp"
+    }
+  }
+}

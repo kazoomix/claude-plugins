@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-dog-photoshoot": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/dog-photoshoot/mcp"
+    }
+  }
+}

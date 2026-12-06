@@ -1,6 +1,782 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.json",
   "name": "kazoomix-plugins",
-  "owner": { "name": "Kazoomix" },
-  "plugins": []
+  "owner": {
+    "name": "Kazoomix"
+  },
+  "plugins": [
+    {
+      "name": "3d-animation-kazoomix",
+      "source": "3d-animation-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "ad-variations-kazoomix",
+      "source": "ad-variations-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "album-cover-art-maker-kazoomix",
+      "source": "album-cover-art-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "album-cover-kazoomix",
+      "source": "album-cover-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "animate-drawing-kazoomix",
+      "source": "animate-drawing-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "anime-stories-kazoomix",
+      "source": "anime-stories-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "anime-story-video-maker-kazoomix",
+      "source": "anime-story-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "app-icons-kazoomix",
+      "source": "app-icons-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "audio-translator-kazoomix",
+      "source": "audio-translator-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "avatar-kazoomix",
+      "source": "avatar-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "avatar-presenter-explainer-video-maker-kazoomix",
+      "source": "avatar-presenter-explainer-video-maker-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "avatar-video-kazoomix",
+      "source": "avatar-video-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "avatar-video-maker-kazoomix",
+      "source": "avatar-video-maker-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "background-music-kazoomix",
+      "source": "background-music-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "background-remover-kazoomix",
+      "source": "background-remover-kazoomix",
+      "description": "Create the background remover you agree on in chat, in the person's Kazoomix account: the price is shown before each run."
+    },
+    {
+      "name": "banner-maker-kazoomix",
+      "source": "banner-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "beat-kazoomix",
+      "source": "beat-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "bedtime-story-kazoomix",
+      "source": "bedtime-story-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "book-cover-kazoomix",
+      "source": "book-cover-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "business-card-kazoomix",
+      "source": "business-card-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "caption-generator-kazoomix",
+      "source": "caption-generator-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "character-art-kazoomix",
+      "source": "character-art-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "character-kazoomix",
+      "source": "character-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "cinematic-video-kazoomix",
+      "source": "cinematic-video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "cinematic-video-maker-with-camera-moves-kazoomix",
+      "source": "cinematic-video-maker-with-camera-moves-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "clip-maker-kazoomix",
+      "source": "clip-maker-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "collage-maker-kazoomix",
+      "source": "collage-maker-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "coloring-page-kazoomix",
+      "source": "coloring-page-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "coloring-page-maker-kazoomix",
+      "source": "coloring-page-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "colorize-photos-kazoomix",
+      "source": "colorize-photos-kazoomix",
+      "description": "Create the colorize photos you agree on in chat, in the person's Kazoomix account: the price is shown before each run."
+    },
+    {
+      "name": "comedy-skit-video-maker-kazoomix",
+      "source": "comedy-skit-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "comedy-skits-kazoomix",
+      "source": "comedy-skits-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "comic-strips-kazoomix",
+      "source": "comic-strips-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "dog-photoshoot-kazoomix",
+      "source": "dog-photoshoot-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "emoji-kazoomix",
+      "source": "emoji-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "explainer-video-generator-kazoomix",
+      "source": "explainer-video-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "explainer-video-kazoomix",
+      "source": "explainer-video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "family-crest-kazoomix",
+      "source": "family-crest-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "family-portrait-kazoomix",
+      "source": "family-portrait-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "fantasy-map-kazoomix",
+      "source": "fantasy-map-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "fashion-designer-kazoomix",
+      "source": "fashion-designer-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "fitness-video-maker-kazoomix",
+      "source": "fitness-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "fitness-videos-kazoomix",
+      "source": "fitness-videos-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "floor-plan-kazoomix",
+      "source": "floor-plan-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "flyer-maker-kazoomix",
+      "source": "flyer-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "graffiti-kazoomix",
+      "source": "graffiti-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "greeting-card-invitation-maker-kazoomix",
+      "source": "greeting-card-invitation-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "greeting-cards-kazoomix",
+      "source": "greeting-cards-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "hairstyle-kazoomix",
+      "source": "hairstyle-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "headshot-kazoomix",
+      "source": "headshot-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "horror-stories-kazoomix",
+      "source": "horror-stories-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "horror-story-video-maker-kazoomix",
+      "source": "horror-story-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-editor-kazoomix",
+      "source": "image-editor-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-enhancer-kazoomix",
+      "source": "image-enhancer-kazoomix",
+      "description": "Create the image enhancer you agree on in chat, in the person's Kazoomix account: the price is shown before each run."
+    },
+    {
+      "name": "image-kazoomix",
+      "source": "image-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-kz-kazoomix",
+      "source": "image-kz-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-to-3d-kazoomix",
+      "source": "image-to-3d-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-translator-kazoomix",
+      "source": "image-translator-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "image-video-generator-kazoomix",
+      "source": "image-video-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "images-video-kazoomix",
+      "source": "images-video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "instrumentals-kazoomix",
+      "source": "instrumentals-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "interior-design-kazoomix",
+      "source": "interior-design-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "invitation-kazoomix",
+      "source": "invitation-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "landscape-design-kazoomix",
+      "source": "landscape-design-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "lesson-video-maker-kazoomix",
+      "source": "lesson-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "line-art-kazoomix",
+      "source": "line-art-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "lip-sync-kazoomix",
+      "source": "lip-sync-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "logo-generator-kazoomix",
+      "source": "logo-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "logo-kazoomix",
+      "source": "logo-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "logo-kz-kazoomix",
+      "source": "logo-kz-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "logo-maker-brand-designer-kazoomix",
+      "source": "logo-maker-brand-designer-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "logo-to-svg-kazoomix",
+      "source": "logo-to-svg-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "love-song-kazoomix",
+      "source": "love-song-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "marketing-visuals-kazoomix",
+      "source": "marketing-visuals-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "meme-kazoomix",
+      "source": "meme-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "monogram-kazoomix",
+      "source": "monogram-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "moodboards-kazoomix",
+      "source": "moodboards-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "motion-graphics-maker-kazoomix",
+      "source": "motion-graphics-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "motion-library-kazoomix",
+      "source": "motion-library-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "music-kazoomix",
+      "source": "music-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "music-maker-kazoomix",
+      "source": "music-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "music-video-maker-kazoomix",
+      "source": "music-video-maker-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "narrated-video-maker-kazoomix",
+      "source": "narrated-video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "pet-portrait-kazoomix",
+      "source": "pet-portrait-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "photo-animator-kz",
+      "source": "photo-animator-kz",
+      "description": "See the pictures already stored in your Kazoomix library and check your account and credits. Lists existing images only; it cannot create, generate or edit files."
+    },
+    {
+      "name": "photo-filter-kazoomix",
+      "source": "photo-filter-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "photo-restoration-kazoomix",
+      "source": "photo-restoration-kazoomix",
+      "description": "Create the photo restoration you agree on in chat, in the person's Kazoomix account: the price is shown before each run."
+    },
+    {
+      "name": "photoshoot-kazoomix",
+      "source": "photoshoot-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "pitch-decks-kazoomix",
+      "source": "pitch-decks-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "pixel-art-kazoomix",
+      "source": "pixel-art-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "pixel-art-kz-kazoomix",
+      "source": "pixel-art-kz-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "podcast-intros-kazoomix",
+      "source": "podcast-intros-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "podcast-maker-kazoomix",
+      "source": "podcast-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "poster-flyer-maker-kazoomix",
+      "source": "poster-flyer-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "poster-kazoomix",
+      "source": "poster-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "posters-kazoomix",
+      "source": "posters-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "presentation-maker-kazoomix",
+      "source": "presentation-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "print-on-demand-designs-kazoomix",
+      "source": "print-on-demand-designs-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "product-photo-generator-kazoomix",
+      "source": "product-photo-generator-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "product-photos-kazoomix",
+      "source": "product-photos-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "ringtone-kazoomix",
+      "source": "ringtone-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "script-to-video-kazoomix",
+      "source": "script-to-video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "sheet-music-maker-kazoomix",
+      "source": "sheet-music-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "short-film-maker-kazoomix",
+      "source": "short-film-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "short-films-kazoomix",
+      "source": "short-films-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "shorts-maker-kazoomix",
+      "source": "shorts-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "sketch-to-image-kazoomix",
+      "source": "sketch-to-image-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "slides-maker-kazoomix",
+      "source": "slides-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "slideshow-video-maker-kazoomix",
+      "source": "slideshow-video-maker-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "social-images-kazoomix",
+      "source": "social-images-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "social-media-image-post-maker-kazoomix",
+      "source": "social-media-image-post-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "social-post-kazoomix",
+      "source": "social-post-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "social-post-maker-kazoomix",
+      "source": "social-post-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "song-generator-kazoomix",
+      "source": "song-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "song-kazoomix",
+      "source": "song-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "sound-effects-kazoomix",
+      "source": "sound-effects-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "stem-splitter-kazoomix",
+      "source": "stem-splitter-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "sticker-kazoomix",
+      "source": "sticker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "stickers-kazoomix",
+      "source": "stickers-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "storybook-kazoomix",
+      "source": "storybook-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "t-shirt-art-kazoomix",
+      "source": "t-shirt-art-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "talking-avatar-kazoomix",
+      "source": "talking-avatar-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "talking-pet-video-kazoomix",
+      "source": "talking-pet-video-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "talking-photo-kazoomix",
+      "source": "talking-photo-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "tattoo-designs-kazoomix",
+      "source": "tattoo-designs-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "tattoo-kazoomix",
+      "source": "tattoo-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "text-to-video-kazoomix",
+      "source": "text-to-video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "thumbnail-kazoomix",
+      "source": "thumbnail-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "thumbnails-kazoomix",
+      "source": "thumbnails-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "trading-card-kazoomix",
+      "source": "trading-card-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "travel-video-documentary-maker-kazoomix",
+      "source": "travel-video-documentary-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "travel-videos-kazoomix",
+      "source": "travel-videos-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "ugc-video-ads-kazoomix",
+      "source": "ugc-video-ads-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "ugc-video-ads-maker-kazoomix",
+      "source": "ugc-video-ads-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "upscale-kazoomix",
+      "source": "upscale-kazoomix",
+      "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-ad-maker-kazoomix",
+      "source": "video-ad-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-dubbing-kazoomix",
+      "source": "video-dubbing-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-editor-kazoomix",
+      "source": "video-editor-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-editor-kz-kazoomix",
+      "source": "video-editor-kz-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-editor-timeline-kazoomix",
+      "source": "video-editor-timeline-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-image-generator-kazoomix",
+      "source": "video-image-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-image-maker-kazoomix",
+      "source": "video-image-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-kazoomix",
+      "source": "video-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-maker-kazoomix",
+      "source": "video-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "video-prompt-generator-kazoomix",
+      "source": "video-prompt-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "vocal-remover-kazoomix",
+      "source": "vocal-remover-kazoomix",
+      "description": "Create the vocal remover you agree on in chat, in the person's Kazoomix account: the price is shown before each run."
+    },
+    {
+      "name": "voice-changer-kazoomix",
+      "source": "voice-changer-kazoomix",
+      "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "voice-generator-kazoomix",
+      "source": "voice-generator-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "voiceover-kazoomix",
+      "source": "voiceover-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "voiceover-kz-kazoomix",
+      "source": "voiceover-kz-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "voiceover-maker-kazoomix",
+      "source": "voiceover-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "wallpapers-kazoomix",
+      "source": "wallpapers-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "youtube-banner-kazoomix",
+      "source": "youtube-banner-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    },
+    {
+      "name": "youtube-thumbnail-maker-kazoomix",
+      "source": "youtube-thumbnail-maker-kazoomix",
+      "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything."
+    }
+  ],
+  "metadata": {
+    "pluginRoot": "./"
+  }
 }

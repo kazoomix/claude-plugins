@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-hairstyle": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/hairstyle/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-comedy-skits": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/comedy-skits/mcp"
+    }
+  }
+}

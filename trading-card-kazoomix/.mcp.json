@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-trading-card": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/trading-card/mcp"
+    }
+  }
+}

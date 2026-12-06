@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-explainer-video-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/explainer-video-generator/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-love-song": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/love-song/mcp"
+    }
+  }
+}

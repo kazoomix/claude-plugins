@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-monogram": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/monogram/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-voice-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/voice-generator/mcp"
+    }
+  }
+}

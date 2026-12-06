@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-ugc-video-ads-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/ugc-video-ads-maker/mcp"
+    }
+  }
+}

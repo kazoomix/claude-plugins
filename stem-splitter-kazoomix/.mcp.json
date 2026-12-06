@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-stem-splitter": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/stem-splitter/mcp"
+    }
+  }
+}

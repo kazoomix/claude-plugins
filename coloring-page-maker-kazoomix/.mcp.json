@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-coloring-page-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/coloring-page-maker/mcp"
+    }
+  }
+}

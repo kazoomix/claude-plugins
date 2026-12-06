@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-cinematic-video": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/cinematic-video/mcp"
+    }
+  }
+}

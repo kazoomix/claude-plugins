@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-presentation-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/presentation-maker/mcp"
+    }
+  }
+}

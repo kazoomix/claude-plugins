@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-social-media-image-post-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/social-media-image-post-maker/mcp"
+    }
+  }
+}

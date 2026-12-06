@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-podcast-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/podcast-maker/mcp"
+    }
+  }
+}

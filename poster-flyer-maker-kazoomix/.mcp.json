@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-poster-flyer-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/poster-flyer-maker/mcp"
+    }
+  }
+}

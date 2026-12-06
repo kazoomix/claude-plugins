@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-horror-story-video-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/horror-story-video-maker/mcp"
+    }
+  }
+}

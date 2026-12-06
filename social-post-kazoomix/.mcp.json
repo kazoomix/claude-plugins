@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-social-post": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/social-post/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-print-on-demand-designs": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/print-on-demand-designs/mcp"
+    }
+  }
+}

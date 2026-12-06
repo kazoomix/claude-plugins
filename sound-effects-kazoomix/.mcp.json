@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-sound-effects": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/sound-effects/mcp"
+    }
+  }
+}

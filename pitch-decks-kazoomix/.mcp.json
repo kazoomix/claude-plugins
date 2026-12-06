@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-pitch-decks": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/pitch-decks/mcp"
+    }
+  }
+}
