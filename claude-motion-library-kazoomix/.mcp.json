@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kazoomix-claude-motion-library": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/claude-motion-library/mcp"
+    }
+  }
+}
