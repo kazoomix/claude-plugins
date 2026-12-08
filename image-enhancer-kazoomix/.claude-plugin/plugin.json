@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "image-enhancer-kazoomix",
   "displayName": "Photo Enhancer",
-  "version": "1.0.0",
-  "description": "Create the image enhancer you agree on in chat, in the person's Kazoomix account: the price is shown before each run.",
+  "version": "1.0.1",
+  "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything.",
   "author": {
     "name": "Kazoomix",
     "url": "https://kazoomix.com"

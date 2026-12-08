@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "vocal-remover-kazoomix",
   "displayName": "Vocal Splitter",
-  "version": "1.0.0",
-  "description": "Create the vocal remover you agree on in chat, in the person's Kazoomix account: the price is shown before each run.",
+  "version": "1.0.1",
+  "description": "See the files already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything.",
   "author": {
     "name": "Kazoomix",
     "url": "https://kazoomix.com"
