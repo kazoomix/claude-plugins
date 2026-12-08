@@ -1,4 +1,4 @@
-# Flyer Maker
+# Flyer Maker Studio
 
 A Claude plugin that shows the person their Kazoomix account.
 

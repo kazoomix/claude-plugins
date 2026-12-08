@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "flyer-maker-kazoomix",
-  "displayName": "Flyer Maker",
+  "displayName": "Flyer Maker Studio",
   "version": "1.0.0",
   "description": "Check your Kazoomix account, plan and remaining credits. It shows account information only; it cannot create, generate or edit anything.",
   "author": {

@@ -3,7 +3,7 @@ name: library-browser
 description: Show the person their Kazoomix account, plan and credit balance. This plugin only reads what already exists; it cannot create, generate or edit any file.
 ---
 
-# Flyer Maker
+# Flyer Maker Studio
 
 This plugin shows the person their Kazoomix account. It works only with files and data that already exist.
 
