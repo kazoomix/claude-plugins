@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "sound-effects-lab",
+  "displayName": "Sound Effects",
+  "version": "1.0.0",
+  "description": "Synthesise a sound effect with code: filtered noise, pitch sweeps and envelopes from a fixed catalogue — whoosh, pop, click, riser, impact, rainfall, rumble, chime — returned as an audio file, saved in your Kazoomix library. Not an audio model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "sound effects",
+    "sfx",
+    "foley",
+    "whoosh",
+    "ambience"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

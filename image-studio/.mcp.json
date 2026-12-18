@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "image-studio": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/image-studio/mcp",
+      "name": "image-studio"
+    }
+  }
+}

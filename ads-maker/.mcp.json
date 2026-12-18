@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ads-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/ads-maker/mcp",
+      "name": "ads-maker"
+    }
+  }
+}

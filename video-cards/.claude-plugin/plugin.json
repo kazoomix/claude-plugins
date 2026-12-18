@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-cards",
+  "displayName": "Video",
+  "version": "1.0.0",
+  "description": "Turn a short brief into a finished video: a sequence of animated title cards with a headline, a supporting line and an accent each, set to motion with shapes and transitions, vertical, wide or square, saved in your Kazoomix library. Rendered with code, without a generative media model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video generator",
+    "video maker",
+    "animated text video",
+    "title cards",
+    "social video"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

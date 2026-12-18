@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "logo-studio",
+  "displayName": "Logo Maker",
+  "version": "1.0.0",
+  "description": "Design a vector logo from a short brief: a geometric mark in the brand's colours with the brand name in clean type, exported as an SVG and a high-resolution PNG, saved in your Kazoomix library. Drawn with code, without a generative media model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "logo maker",
+    "logo design",
+    "brand logo",
+    "vector logo",
+    "logotype"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "music-maker",
+  "displayName": "Music Maker",
+  "version": "1.0.0",
+  "description": "Compose an original backing track with code: a chord progression, bass and percussion in the chosen key, tempo and mood, synthesised with oscillators and mixed down, saved in your Kazoomix library. Not an AI music model; for background music in videos, podcasts and games.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "music maker",
+    "music generator",
+    "background music",
+    "soundtrack",
+    "instrumental"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

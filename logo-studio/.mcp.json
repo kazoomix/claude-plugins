@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "logo-studio": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/logo-studio/mcp",
+      "name": "logo-studio"
+    }
+  }
+}

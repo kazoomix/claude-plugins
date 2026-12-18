@@ -6,6 +6,56 @@
   },
   "plugins": [
     {
+      "name": "video-cards",
+      "source": "video-cards",
+      "description": "Turn a short brief into a finished video of animated title cards, with code."
+    },
+    {
+      "name": "video-editor-pro",
+      "source": "video-editor-pro",
+      "description": "Edit a video from your library: trim, reframe, speed, GIF, with a link to the editor."
+    },
+    {
+      "name": "logo-studio",
+      "source": "logo-studio",
+      "description": "Design a vector logo from a brief: a geometric mark and the brand name, SVG and PNG."
+    },
+    {
+      "name": "image-studio",
+      "source": "image-studio",
+      "description": "Compose a poster, quote card or pattern with code, as a PNG."
+    },
+    {
+      "name": "ads-maker",
+      "source": "ads-maker",
+      "description": "Lay out a promotional creative from your product picture and copy, as a PNG."
+    },
+    {
+      "name": "sound-effects-lab",
+      "source": "sound-effects-lab",
+      "description": "Synthesise a sound effect with code from a fixed catalogue of types."
+    },
+    {
+      "name": "music-maker",
+      "source": "music-maker",
+      "description": "Compose an original backing track with code: chords, bass and percussion."
+    },
+    {
+      "name": "song-maker",
+      "source": "song-maker",
+      "description": "Write a songwriter's demo: lyric sheet, engraved score and a melody guide."
+    },
+    {
+      "name": "song-generator",
+      "source": "song-generator",
+      "description": "Compose a short melodic hook loop with code from a seeded note sequence."
+    },
+    {
+      "name": "text-to-speech",
+      "source": "text-to-speech",
+      "description": "Read a script aloud with classic rule-based formant voices."
+    },
+    {
       "name": "3d-animation-kazoomix",
       "source": "3d-animation-kazoomix",
       "description": "See the images already stored in your Kazoomix library and check your account and credits. Lists existing files only; it cannot create, generate or edit anything."

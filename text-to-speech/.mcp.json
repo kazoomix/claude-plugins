@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "text-to-speech": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/text-to-speech/mcp",
+      "name": "text-to-speech"
+    }
+  }
+}

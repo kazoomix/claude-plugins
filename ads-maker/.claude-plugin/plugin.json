@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "ads-maker",
+  "displayName": "ADS maker",
+  "version": "1.0.0",
+  "description": "Lay out a promotional creative from your product picture and copy: the headline, an offer line and a call-to-action button on a brand-colour template, exported as a PNG ready for a social ad, saved in your Kazoomix library. Without a generative media model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "ads maker",
+    "ad creative",
+    "social ad",
+    "banner maker",
+    "promo design"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

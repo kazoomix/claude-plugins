@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "song-generator",
+  "displayName": "Song Generator",
+  "version": "1.0.0",
+  "description": "Compose a short melodic hook loop with code: a seeded sequence of notes on the chosen scale and tempo over a bass root, saved in your Kazoomix library. Not an AI music model; a starting riff for a song.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "song generator",
+    "melody generator",
+    "hook loop",
+    "riff maker",
+    "compose a melody"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

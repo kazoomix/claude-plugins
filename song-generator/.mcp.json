@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "song-generator": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/song-generator/mcp",
+      "name": "song-generator"
+    }
+  }
+}

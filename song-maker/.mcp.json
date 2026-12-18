@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "song-maker": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/song-maker/mcp",
+      "name": "song-maker"
+    }
+  }
+}

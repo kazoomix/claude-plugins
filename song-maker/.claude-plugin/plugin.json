@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "song-maker",
+  "displayName": "Song Maker",
+  "version": "1.0.0",
+  "description": "Write a songwriter's demo: the lyric and chord sheet, an engraved score of the melody and a sine-tone audio guide to check it by ear, saved in your Kazoomix library. No song-generation model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "song maker",
+    "songwriting",
+    "lyrics",
+    "song demo",
+    "chord sheet"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

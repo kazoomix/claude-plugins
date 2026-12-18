@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sound-effects-lab": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/sound-effects-lab/mcp",
+      "name": "sound-effects-lab"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "video-editor-pro",
+  "displayName": "Video Editor",
+  "version": "1.0.0",
+  "description": "Edit a video from your library: trim the start and end, reframe to vertical, square or wide, change the speed, mute it, or turn it into a GIF, saved in your Kazoomix library with a link to open it in the editor. Plain video tools, without a generative media model.",
+  "author": {
+    "name": "Kazoomix",
+    "url": "https://kazoomix.com"
+  },
+  "homepage": "https://kazoomix.com/connectors#claude",
+  "repository": "https://github.com/kazoomix/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "video editor",
+    "video editing",
+    "trim video",
+    "reframe video",
+    "video to gif"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kazoomix.com/legal/privacy",
+  "termsOfServiceUrl": "https://kazoomix.com/legal/terms",
+  "supportUrl": "https://kazoomix.com/support",
+  "documentationUrl": "https://kazoomix.com/connectors#claude"
+}

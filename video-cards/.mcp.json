@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "video-cards": {
+      "type": "http",
+      "url": "https://kazoomix.com/api/claude/video-cards/mcp",
+      "name": "video-cards"
+    }
+  }
+}
