@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "song-maker",
-  "displayName": "Song Maker",
+  "displayName": "Song Maker - Kazoomix",
   "version": "1.0.0",
   "description": "Write a songwriter's demo: the lyric and chord sheet, an engraved score of the melody and a sine-tone audio guide to check it by ear, saved in your Kazoomix library. No song-generation model.",
   "author": {

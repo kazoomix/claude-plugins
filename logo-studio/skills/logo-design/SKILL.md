@@ -3,7 +3,7 @@ name: logo-design
 description: "Use when the person wants a logo, a brand mark or a logotype: design a vector logo with Kazoomix and give them the SVG and PNG."
 ---
 
-# Logo Maker
+# Logo Maker - Kazoomix
 
 Design the logo from the brief: a geometric mark, the brand name in clean type, an optional tagline. The output is the finished logo as SVG and PNG, not a prompt for another service.
 

@@ -1,4 +1,4 @@
-# Text to Speech
+# Text to Speech - Kazoomix
 
 Read a script aloud with classic rule-based formant voices: vowels from formant resonators, consonants from shaped noise, flat pitch — a robotic, clearly synthetic reading, not a neural voice model. Saved in your Kazoomix library..
 

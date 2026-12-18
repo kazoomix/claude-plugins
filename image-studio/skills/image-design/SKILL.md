@@ -3,7 +3,7 @@ name: image-design
 description: "Use when the person wants a poster, a quote card, a patterned background or a designed graphic: compose it with Kazoomix and give them the PNG."
 ---
 
-# Image
+# Image - Kazoomix
 
 Compose the graphic from the brief: shapes in a colour theme, the headline in clean type. The output is the finished PNG, not a prompt for another service.
 

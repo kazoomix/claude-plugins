@@ -1,4 +1,4 @@
-# Image
+# Image - Kazoomix
 
 Compose a designed graphic with code: a poster, a quote card or a patterned background, geometric shapes in a colour theme with the headline in clean type, exported as a PNG, saved in your Kazoomix library.
 

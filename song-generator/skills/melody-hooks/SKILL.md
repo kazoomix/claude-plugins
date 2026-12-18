@@ -3,7 +3,7 @@ name: melody-hooks
 description: "Use when the person wants a melody, a hook, a riff or a loop to start a song: compose it with Kazoomix and give them the audio."
 ---
 
-# Song Generator
+# Song Generator - Kazoomix
 
 Compose the hook from a seeded note sequence on the chosen scale. The output is the finished loop, not a prompt for another service.
 

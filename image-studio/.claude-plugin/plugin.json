@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "image-studio",
-  "displayName": "Image",
+  "displayName": "Image - Kazoomix",
   "version": "1.0.0",
   "description": "Compose a designed graphic with code: a poster, a quote card or a patterned background, geometric shapes in a colour theme with the headline in clean type, exported as a PNG, saved in your Kazoomix library. Without a generative media model.",
   "author": {

@@ -3,7 +3,7 @@ name: video-editing
 description: "Use when the person wants to edit, trim, cut, reframe, speed up or turn a video into a GIF: edit their video with Kazoomix and give them the file and the editor link."
 ---
 
-# Video Editor
+# Video Editor - Kazoomix
 
 Edit the person's video with plain tools. The result is the edited file, saved in their library, with a link to open it in the editor.
 

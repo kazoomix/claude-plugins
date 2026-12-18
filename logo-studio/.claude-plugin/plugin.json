@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "logo-studio",
-  "displayName": "Logo Maker",
+  "displayName": "Logo Maker - Kazoomix",
   "version": "1.0.0",
   "description": "Design a vector logo from a short brief: a geometric mark in the brand's colours with the brand name in clean type, exported as an SVG and a high-resolution PNG, saved in your Kazoomix library. Drawn with code, without a generative media model.",
   "author": {

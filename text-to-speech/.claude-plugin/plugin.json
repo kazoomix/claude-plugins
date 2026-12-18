@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "text-to-speech",
-  "displayName": "Text to Speech",
+  "displayName": "Text to Speech - Kazoomix",
   "version": "1.0.0",
   "description": "Read a script aloud with classic rule-based formant voices: vowels from formant resonators, consonants from shaped noise, flat pitch — a robotic, clearly synthetic reading, not a neural voice model. Saved in your Kazoomix library.",
   "author": {

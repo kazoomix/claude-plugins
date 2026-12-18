@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "ads-maker",
-  "displayName": "ADS maker",
+  "displayName": "ADS maker - Kazoomix",
   "version": "1.0.0",
   "description": "Lay out a promotional creative from your product picture and copy: the headline, an offer line and a call-to-action button on a brand-colour template, exported as a PNG ready for a social ad, saved in your Kazoomix library. Without a generative media model.",
   "author": {

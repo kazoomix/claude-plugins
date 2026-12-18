@@ -1,4 +1,4 @@
-# ADS maker
+# ADS maker - Kazoomix
 
 Lay out a promotional creative from your product picture and copy: the headline, an offer line and a call-to-action button on a brand-colour template, exported as a PNG ready for a social ad, saved in your Kazoomix library.
 

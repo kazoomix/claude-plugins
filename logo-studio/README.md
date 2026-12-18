@@ -1,4 +1,4 @@
-# Logo Maker
+# Logo Maker - Kazoomix
 
 Design a vector logo from a short brief: a geometric mark in the brand's colours with the brand name in clean type, exported as an SVG and a high-resolution PNG, saved in your Kazoomix library.
 

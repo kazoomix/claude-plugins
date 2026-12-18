@@ -1,4 +1,4 @@
-# Song Generator
+# Song Generator - Kazoomix
 
 Compose a short melodic hook loop with code: a seeded sequence of notes on the chosen scale and tempo over a bass root, saved in your Kazoomix library.
 

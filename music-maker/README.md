@@ -1,4 +1,4 @@
-# Music Maker
+# Music Maker - Kazoomix
 
 Compose an original backing track with code: a chord progression, bass and percussion in the chosen key, tempo and mood, synthesised with oscillators and mixed down, saved in your Kazoomix library.
 

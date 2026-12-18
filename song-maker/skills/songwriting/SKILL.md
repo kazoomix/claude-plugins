@@ -3,7 +3,7 @@ name: songwriting
 description: "Use when the person wants to write a song, lyrics, a chorus or a song demo: build the songwriter's demo with Kazoomix."
 ---
 
-# Song Maker
+# Song Maker - Kazoomix
 
 Help the person write the lyrics and a short melody, then produce the lyric sheet, the score and a sine-tone audio guide. The audio is a melody guide, not a singing voice.
 

@@ -3,7 +3,7 @@ name: title-cards
 description: "Use when the person wants a video, a video clip, an animated text video, a title-card video or a short social video made from a brief: create a finished MP4 with Kazoomix and give them its file link."
 ---
 
-# Video
+# Video - Kazoomix
 
 Turn the person's brief into a finished clip of animated title cards. Each card has a headline, a supporting line and an optional accent colour. The tool renders the completed MP4 with animated cards, accent shapes, a progress bar and transitions, with code. It does not ask you to prepare a later generation job.
 

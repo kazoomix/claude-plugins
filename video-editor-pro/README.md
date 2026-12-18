@@ -1,4 +1,4 @@
-# Video Editor
+# Video Editor - Kazoomix
 
 Edit a video from your library: trim the start and end, reframe to vertical, square or wide, change the speed, mute it, or turn it into a GIF, saved in your Kazoomix library with a link to open it in the editor.
 

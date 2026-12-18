@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "music-maker",
-  "displayName": "Music Maker",
+  "displayName": "Music Maker - Kazoomix",
   "version": "1.0.0",
   "description": "Compose an original backing track with code: a chord progression, bass and percussion in the chosen key, tempo and mood, synthesised with oscillators and mixed down, saved in your Kazoomix library. Not an AI music model; for background music in videos, podcasts and games.",
   "author": {

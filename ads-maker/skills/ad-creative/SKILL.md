@@ -3,7 +3,7 @@ name: ad-creative
 description: "Use when the person wants an ad, a promotional creative, a social ad or a banner: lay it out with Kazoomix and give them the PNG."
 ---
 
-# ADS maker
+# ADS maker - Kazoomix
 
 Lay out the creative from the person's copy and optional product picture: headline, offer, call-to-action button. The output is the finished PNG, not a prompt for another service.
 

@@ -3,7 +3,7 @@ name: music-composition
 description: "Use when the person wants background music, a backing track, a soundtrack or an instrumental: compose it with Kazoomix and give them the audio."
 ---
 
-# Music Maker
+# Music Maker - Kazoomix
 
 Compose the backing track from a fixed progression with oscillators. The output is the finished audio file, not a prompt for another service.
 

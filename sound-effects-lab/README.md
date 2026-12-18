@@ -1,4 +1,4 @@
-# Sound Effects
+# Sound Effects - Kazoomix
 
 Synthesise a sound effect with code: filtered noise, pitch sweeps and envelopes from a fixed catalogue — whoosh, pop, click, riser, impact, rainfall, rumble, chime — returned as an audio file, saved in your Kazoomix library.
 

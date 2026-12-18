@@ -3,7 +3,7 @@ name: sound-design
 description: "Use when the person wants a sound effect, a whoosh, a riser, an impact, rain or a foley sound: synthesise it with Kazoomix and give them the audio."
 ---
 
-# Sound Effects
+# Sound Effects - Kazoomix
 
 Synthesise the effect from a fixed catalogue, with oscillators and envelopes. The output is the finished audio file.
 

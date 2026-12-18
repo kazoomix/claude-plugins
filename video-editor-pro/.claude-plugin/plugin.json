@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "video-editor-pro",
-  "displayName": "Video Editor",
+  "displayName": "Video Editor - Kazoomix",
   "version": "1.0.0",
   "description": "Edit a video from your library: trim the start and end, reframe to vertical, square or wide, change the speed, mute it, or turn it into a GIF, saved in your Kazoomix library with a link to open it in the editor. Plain video tools, without a generative media model.",
   "author": {

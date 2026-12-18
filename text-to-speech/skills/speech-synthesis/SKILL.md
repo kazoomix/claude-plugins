@@ -3,7 +3,7 @@ name: speech-synthesis
 description: "Use when the person wants text read aloud, a synthetic voice, a robotic reading or formant speech: synthesise it with Kazoomix and give them the audio."
 ---
 
-# Text to Speech
+# Text to Speech - Kazoomix
 
 Read the text with rule-based formant synthesis: a flat, robotic voice. The output is the finished audio file.
 

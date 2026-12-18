@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "video-cards",
-  "displayName": "Video",
+  "displayName": "Video - Kazoomix",
   "version": "1.0.0",
   "description": "Turn a short brief into a finished video: a sequence of animated title cards with a headline, a supporting line and an accent each, set to motion with shapes and transitions, vertical, wide or square, saved in your Kazoomix library. Rendered with code, without a generative media model.",
   "author": {

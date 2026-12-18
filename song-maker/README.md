@@ -1,4 +1,4 @@
-# Song Maker
+# Song Maker - Kazoomix
 
 Write a songwriter's demo: the lyric and chord sheet, an engraved score of the melody and a sine-tone audio guide to check it by ear, saved in your Kazoomix library. No song-generation model..
 

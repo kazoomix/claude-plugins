@@ -1,4 +1,4 @@
-# Video
+# Video - Kazoomix
 
 Turn a short brief into a finished video: a sequence of animated title cards, each with a headline, a supporting line and an accent, set to motion with shapes, a progress bar and transitions. Vertical, wide or square, saved in your Kazoomix library and returned as `file_url`.
 
